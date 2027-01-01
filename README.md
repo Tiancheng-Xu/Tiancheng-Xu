@@ -1,8 +1,8 @@
 # Hi, I'm Tiancheng Xu
 
-Full-stack engineer with 8 years of software development and FDE delivery experience. I lead requirements, architecture trade-offs, delivery, and iteration for AI Agent, full-stack, and engineering-tool products, distinguishing released products from ongoing enhancements.
+Full-stack engineer with 8 years of software development experience, including public-sector low-code/no-code application development and on-site FDE delivery. I lead requirements, architecture trade-offs, delivery, and iteration for AI Agent, full-stack, and engineering-tool products, distinguishing released products from ongoing enhancements.
 
-拥有 8 年软件开发与 FDE 交付经验，主控本人负责的需求、方案与上线迭代；聚焦 AI Agent、全栈与工程工具产品，将业务规则、运行边界和可验证交付连成闭环。
+拥有 8 年软件开发经验，具备政企低代码 / 零代码应用开发与 FDE 驻场交付经历；主控本人负责的需求澄清、平台复用与定制取舍、应用 / API、系统集成、现场验收与上线迭代，聚焦 AI Agent、全栈与工程工具产品。
 
 实际产品已上线或完成本机交付；当前增强版本、运行环境与公开证据分别说明。
 
@@ -31,9 +31,9 @@ AI 内容商业化探索：主导「金金」原创 IP 的选题、AI 创作、�
 - 协同 PostgreSQL / pgvector、GraphQL、Webhook / SSE、消息队列及 AWS 完成系统联调，推进异步任务、并发控制和状态流转。
 - 参与 MetaMask 签名、智能合约托管 / 结算、IPFS / 链上结果证据及 AI 内容生产工作流的接口与端到端联调。
 
-### 2023–2026 · Government low-code / FDE engineering · Ningbo
+### 2023–2026 · Government low-code / no-code development & on-site FDE delivery · Ningbo
 
-- 驻场服务宁波市公安局科信、特警等相关业务部门，主控本人负责的低零代码 / FDE 应用交付，将需求拆成输入、规则、输出和验收，权衡平台复用与定制，推进系统集成与上线迭代。
+- 驻场服务宁波市公安局科信、特警等相关业务部门，负责本人承担的低代码 / 零代码应用开发与 FDE 交付，将需求拆成输入、规则、输出和验收，权衡平台复用与定制开发，推进应用配置、接口对接、系统集成与上线迭代。
 - 与市局、分局科信部门及派出所保持业务沟通，协调需求变更、联调验收与持续迭代。
 - 在连续交付中由页面实现拓展至前中台协作、模块边界设计和问题闭环，对系统鲁棒性、可维护性与交付质量形成更全面、深入的理解。
 
